@@ -40,6 +40,7 @@ useEffect( () => {consultar()}, [] );
                 <th>Nome</th>
                 <th>Cidades</th>
                 <th>Estado</th>
+                <th></th>
               </tr>
 
               {alunos.map(
@@ -48,6 +49,9 @@ useEffect( () => {consultar()}, [] );
                       <td>{aluno.nome}</td>
                       <td>{aluno.cidade}</td>
                       <td>{aluno.estado}</td>
+                      <td>
+                        <Link to={"/visualizar/" + aluno.codigo}>Visualizar</Link>
+                      </td>
                   </tr>
                 )
               )}
