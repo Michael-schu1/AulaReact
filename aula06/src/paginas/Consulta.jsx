@@ -22,7 +22,7 @@ export default function Consulta()
 
 }
 
-useEffect( () => {consultar()}, [] );
+  useEffect( () => {consultar()}, [] );
 
   return (
     <div>
@@ -41,6 +41,9 @@ useEffect( () => {consultar()}, [] );
                 <th>Cidades</th>
                 <th>Estado</th>
                 <th></th>
+
+                <th></th>
+                <th></th>
               </tr>
 
               {alunos.map(
@@ -51,6 +54,12 @@ useEffect( () => {consultar()}, [] );
                       <td>{aluno.estado}</td>
                       <td>
                         <Link to={"/visualizar/" + aluno.codigo}>Visualizar</Link>
+                      </td>
+                      <td>
+                        <Link to={"/alteracao/" + aluno.codigo}>Alterar</Link>
+                      </td>
+                      <td>
+                        <Link to={"/exclusao/" + aluno.codigo}>Excluir</Link>
                       </td>
                   </tr>
                 )

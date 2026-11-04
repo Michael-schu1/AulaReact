@@ -68,7 +68,6 @@ export default function Cadastro()
                     />
                 </p>
                 <p>
-                  Digite o nome do aluno <br />
                     <input type="button"
                           value={aguardando ? "Aguarde..." : "Cadastrar"}
                           onClick={cadastrar}
