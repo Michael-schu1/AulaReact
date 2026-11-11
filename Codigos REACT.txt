@@ -16,3 +16,33 @@ Oxlint
 ---------------------------------------------------
 Instalando o gerenciamento das rotas:
 npm install react-router-dom
+
+
+
+import { useState, useEffect } from "react";
+import {Link} from "react-router-dom";
+import {supabase} from "./supabase";
+
+export default function Consulta()
+{
+
+  
+
+
+
+ 
+  return (
+    <div>
+      <h1></h1>      
+
+      <div className="conteudo">
+
+          
+
+          <p>
+            <Link to="/">Voltar</Link>
+          </p>
+      </div>
+    </div>
+  )
+}
